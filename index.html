@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aliyu Hassan Abdulkadir | Motion Designer &amp; Video Editor</title>
+<meta name="description" content="Portfolio of Aliyu Hassan Abdulkadir — motion graphics designer and video editor crafting brand films, product promos, and visual storytelling.">
+<meta property="og:title" content="Aliyu Hassan Abdulkadir | Motion Designer &amp; Video Editor">
+<meta property="og:description" content="Motion graphics, video editing, and visual storytelling. Selected work.">
+<meta property="og:image" content="aliyu.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f5f5f5' font-family='Helvetica Neue,Arial,sans-serif' font-weight='300' font-size='36'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--fg:#f5f5f5;--mut:#8a8a8a;--line:rgba(255,255,255,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--fg);font-family:Geist,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:1px solid var(--fg);outline-offset:4px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;transition:none}
+main{position:relative;z-index:1;height:100dvh;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+main::-webkit-scrollbar{display:none}
+section{height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:grid;place-items:center;overflow:hidden}
+header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(18px + env(safe-area-inset-top,0px)) 24px 18px;font-size:14px;pointer-events:none;mix-blend-mode:difference}
+header>*{pointer-events:auto}
+header nav{display:flex;gap:22px}
+.count{color:var(--mut);font-variant-numeric:tabular-nums}
+header a:hover{opacity:.6}
+
+.hero{place-items:end start;padding:0 24px 17dvh}
+.hero h1{font-weight:300;font-size:clamp(64px,14vw,210px);line-height:.92;letter-spacing:-.05em}
+.hero .subname{margin-top:14px;font-size:13px;letter-spacing:.04em;color:var(--mut);text-transform:uppercase}
+.hero p{margin-top:20px;color:var(--mut);font-size:clamp(15px,1.4vw,18px);line-height:1.5;max-width:36ch}
+.hero .row{display:flex;gap:26px;margin-top:30px;font-size:15px;flex-wrap:wrap}
+.hero .row a{border-bottom:1px solid var(--line);padding-bottom:3px}
+.hero .row a:hover{border-color:var(--fg)}
+.avail{display:flex;align-items:center;gap:10px;margin-top:34px;font-size:13px;color:var(--mut)}
+.avail i{width:7px;height:7px;border-radius:50%;background:#3ddc84}
+.portrait{position:absolute;top:11dvh;right:5vw;width:min(44vw,300px);aspect-ratio:2/3;border-radius:6px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.65);transform:translateY(var(--ty,0)) perspective(1000px) rotateZ(6deg) rotateX(var(--rx,0deg)) rotateY(var(--ry,-8deg));transition:transform .2s ease-out;will-change:transform}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:800px){.portrait{--ty:-50%;top:50%;right:7vw;width:min(27vw,440px,calc(78dvh*2/3))}}
+.hint{position:absolute;bottom:calc(22px + env(safe-area-inset-bottom,0px));right:24px;font-size:13px;color:var(--mut)}
+@media(min-width:800px){.hero{place-items:center start;padding-bottom:0}}
+
+.stage{position:relative;background:#0a0a0a;overflow:hidden;max-width:100vw;cursor:pointer;transition:transform .3s ease-out;will-change:transform}
+.stage.tall{aspect-ratio:9/16;height:100dvh}
+.stage.wide{aspect-ratio:16/9;width:min(100vw,1280px)}
+@media(min-width:760px){.stage{border-radius:6px;box-shadow:0 40px 90px rgba(0,0,0,.7)}.stage.tall{height:min(92dvh,940px)}}
+.stage video,.fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fallback{display:grid;place-items:center;text-align:center;padding:24px;color:var(--mut);font-size:14px;border:1px solid var(--line)}
+.shade{position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.78));pointer-events:none}
+.bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.18)}
+.bar b{display:block;height:100%;width:0;background:#fff}
+.info{position:absolute;left:0;bottom:0;right:64px;padding:0 20px 26px;pointer-events:none}
+.info h2{font-weight:500;font-size:clamp(17px,2vw,22px);letter-spacing:-.01em}
+.info .meta{margin-top:6px;font-size:13px;color:#cfcfcf;line-height:1.5}
+.info .desc{margin-top:8px;font-size:13px;line-height:1.5;color:#bdbdbd;max-width:44ch}
+.rail{position:absolute;right:8px;bottom:24px;display:flex;flex-direction:column;gap:6px;z-index:5}
+.rail button,.rail a{width:44px;height:44px;display:grid;place-items:center;opacity:.9}
+.rail button:hover,.rail a:hover{opacity:1}
+.rail svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 6px rgba(0,0,0,.6))}
+.rail .on svg{fill:#fff}
+.paused::after{content:"Paused";position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.4);font-size:13px;pointer-events:none}
+
+.about{place-items:start;align-content:center;padding:70px 24px 40px;overflow-y:auto;gap:36px;scrollbar-width:none}
+.about::-webkit-scrollbar{display:none}
+.about .cols{display:grid;gap:36px;width:100%;max-width:1100px}
+@media(min-width:900px){.about .cols{grid-template-columns:1.1fr .9fr;gap:70px}}
+.about h2,.contact h2{font-weight:300;font-size:clamp(30px,5.5vw,70px);line-height:1.03;letter-spacing:-.035em}
+.about p{margin-top:20px;color:var(--mut);line-height:1.65;font-size:clamp(15px,1.4vw,17px);max-width:50ch}
+.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.stats b{display:block;font-weight:300;font-size:clamp(32px,4vw,52px);letter-spacing:-.03em}
+.stats span{font-size:13px;color:var(--mut)}
+.about h3{font-weight:400;font-size:13px;color:var(--mut);margin-bottom:12px}
+.list{list-style:none;border-top:1px solid var(--line);margin-bottom:30px}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.list li span{color:var(--mut);font-size:14px;text-align:right}
+.contact{place-items:center start;padding:0 24px}
+.contact>div{max-width:760px}
+.contact p{margin-top:22px;color:var(--mut);line-height:1.6;max-width:44ch}
+.mail{display:inline-block;margin-top:34px;font-size:clamp(18px,2.8vw,32px);border-bottom:1px solid var(--line);padding-bottom:4px;word-break:break-all}
+.mail:hover{border-color:var(--fg)}
+.links{display:flex;gap:24px;margin-top:28px;flex-wrap:wrap;font-size:14px;color:var(--mut)}
+.links a:hover{color:var(--fg)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,12px);background:#fff;color:#000;padding:9px 16px;border-radius:4px;font-size:13px;opacity:0;transition:.25s;z-index:30;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a href="#" id="brand">Aliyu</a>
+  <span class="count" id="count"></span>
+  <nav><a href="#about" id="aboutBtn">About</a><a href="#contact" id="contactBtn">Contact</a></nav>
+</header>
+<main id="feed"></main>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* =====================================================
+   EDIT THIS SECTION ONLY. Everything else updates itself.
+   ===================================================== */
+const SITE = {
+  name: "Aliyu",
+  fullName: "Aliyu Hassan Abdulkadir",
+  role: "Motion designer and video editor",
+  intro: "I design and cut moving image for brands, products and creators — from concept and illustration to final motion.",
+  available: "Available for freelance and full-time roles",
+  cv: "", // Optional: place resume.pdf in this folder and set cv: "resume.pdf"
+  photo: "aliyu.jpg",
+  aboutTitle: "Story first. Then motion, rhythm and polish.",
+  about: "I'm Aliyu Hassan Abdulkadir, a motion graphics designer and video editor with 1 year of experience crafting product promos, kinetic typography, and social-first edits. I focus on sharp pacing, clean design systems, and purposeful movement that holds attention from the first frame.",
+  stats: [
+    { n: "1", l: "Year of experience" },
+    { n: "20+", l: "Projects delivered" }
+  ],
+  skills: [
+    ["Motion graphics & UI animation", "After Effects"],
+    ["Video editing & pacing", "Premiere Pro"],
+    ["Vector design & brand assets", "Adobe Illustrator"],
+    ["Kinetic typography & VFX", "After Effects"],
+    ["Vertical social storytelling", "Reels, Shorts & Ads"]
+  ],
+  experience: [
+    { role: "Motion Designer & Video Editor", place: "Freelance / Independent", years: "2025 to now" }
+  ],
+  contactTitle: "Open to your next project or role.",
+  contactText: "Send a short brief or a link to your project. I reply within one working day.",
+  email: "aliyuhassanabdulkadir@gmail.com",
+  links: [
+    { label: "Instagram", url: "https://www.instagram.com/alee.u_/" },
+    { label: "X",         url: "https://x.com/alee_u_" },
+    { label: "WhatsApp",  url: "https://wa.me/2348145939524" }
+  ]
+};
+
+/* ratio: "tall" (9:16 vertical) or "wide" (16:9 horizontal)
+   video: file path (videos/name.mp4) or a full URL
+   poster: optional thumbnail image path                      */
+const PROJECTS = [
+  {
+    title: "Bybit Multi-Asset Promo",
+    client: "Bybit (Concept)",
+    year: "2026",
+    role: "Motion design, UI animation",
+    desc: "Fast-paced vertical promo showcasing crypto, stocks, gold and AI trading through sleek kinetic UI.",
+    tags: ["After Effects", "Illustrator"],
+    video: "bybit-showreel.mp4",
+    poster: "bybit-showreel.jpg",
+    ratio: "tall"
+  },
+  {
+    title: "Giserve Product Launch",
+    client: "Giserve",
+    year: "2026",
+    role: "Motion design, product storytelling",
+    desc: "Clean fintech motion ad highlighting instant wallet funding, live balances and seamless app flows.",
+    tags: ["After Effects", "Illustrator"],
+    video: "giserve.mp4",
+    poster: "giserve.jpg",
+    ratio: "tall"
+  },
+  {
+    title: "HOPE — AE UI Breakdown",
+    client: "Personal Project",
+    year: "2026",
+    role: "Motion design, compositing",
+    desc: "Behind-the-scenes After Effects breakdown revealing the timeline architecture, camera nulls and speed graphs.",
+    tags: ["After Effects"],
+    video: "hope-ae-breakdown.mp4",
+    poster: "hope-ae-breakdown.jpg",
+    ratio: "tall"
+  },
+  {
+    title: "Storm Cloud VFX Study",
+    client: "Personal Study",
+    year: "2026",
+    role: "Procedural VFX, lighting",
+    desc: "Atmospheric procedural storm cloud simulation built natively with layered noise, displacement and lighting.",
+    tags: ["After Effects"],
+    video: "storm-cloud.mp4",
+    poster: "storm-cloud.jpg",
+    ratio: "tall"
+  }
+];
+/* ===================== END OF EDIT AREA ===================== */
+
+const $ = (s, r = document) => r.querySelector(s);
+const feed = $("#feed"), toast = $("#toast"), N = PROJECTS.length;
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const svg = p => `<svg viewBox="0 0 24 24">${p}</svg>`;
+const ic = {
+  heart: svg('<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/>'),
+  share: svg('<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/>'),
+  sound: svg('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>'),
+  mute: svg('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M22 9l-6 6M16 9l6 6"/>'),
+  mail: svg('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>')
+};
+
+document.title = `${SITE.fullName || SITE.name} | ${SITE.role}`;
+$("#brand").textContent = SITE.name;
+
+const secondCta = SITE.cv
+  ? `<a href="${esc(SITE.cv)}" download>Download CV</a>`
+  : `<a href="#contact" id="heroContact">Get in touch</a>`;
+
+let html = `<section class="hero" data-i="0"><div><h1>${esc(SITE.name)}</h1>${SITE.fullName && SITE.fullName !== SITE.name ? `<div class="subname">${esc(SITE.fullName)}</div>` : ""}<p>${esc(SITE.role)}. ${esc(SITE.intro)}</p>
+  <div class="row"><a href="#p1" id="viewWork">View work</a>${secondCta}</div>
+  <div class="avail"><i></i>${esc(SITE.available)}</div></div><div class="hint">Scroll</div>${SITE.photo ? `<div class="portrait"><img src="${esc(SITE.photo)}" alt="Portrait of ${esc(SITE.fullName || SITE.name)}" onerror="this.parentNode.remove()"></div>` : ""}</section>`;
+PROJECTS.forEach((p, i) => {
+  html += `<section class="proj" id="p${i + 1}" data-i="${i + 1}">
+    <div class="stage ${p.ratio === "wide" ? "wide" : "tall"}">
+      <video playsinline muted loop preload="${i < 2 ? "auto" : "metadata"}" ${p.poster ? `poster="${esc(p.poster)}"` : ""} src="${esc(p.video)}"></video>
+      <div class="shade"></div>
+      <div class="info"><h2>${esc(p.title)}</h2>
+        <div class="meta">${esc(p.client)}, ${esc(p.year)}. ${esc(p.role)}${p.tags && p.tags.length ? ". " + esc(p.tags.join(", ")) : ""}</div>
+        <p class="desc">${esc(p.desc)}</p></div>
+      <div class="rail">
+        <button class="like" aria-label="Like">${ic.heart}</button>
+        <button class="snd" aria-label="Toggle sound">${ic.mute}</button>
+        <button class="shr" aria-label="Share">${ic.share}</button>
+        <a href="mailto:${esc(SITE.email)}?subject=${encodeURIComponent("About: " + p.title)}" aria-label="Email about this project">${ic.mail}</a>
+      </div>
+      <div class="bar"><b></b></div>
+    </div></section>`;
+});
+html += `<section class="about" id="about" data-i="${N + 1}"><div class="cols">
+  <div><h2>${esc(SITE.aboutTitle)}</h2><p>${esc(SITE.about)}</p>
+    <div class="stats">${SITE.stats.map(s => `<div><b>${esc(s.n)}</b><span>${esc(s.l)}</span></div>`).join("")}</div></div>
+  <div><h3>Skills and tools</h3><ul class="list">${SITE.skills.map(s => `<li>${esc(s[0])}<span>${esc(s[1])}</span></li>`).join("")}</ul>
+    <h3>Experience</h3><ul class="list">${SITE.experience.map(x => `<li><div>${esc(x.role)}<br><span style="text-align:left;display:block">${esc(x.place)}</span></div><span>${esc(x.years)}</span></li>`).join("")}</ul></div>
+</div></section>
+<section class="contact" id="contact" data-i="${N + 2}"><div>
+  <h2>${esc(SITE.contactTitle)}</h2><p>${esc(SITE.contactText)}</p>
+  <a class="mail" href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>
+  <div class="links">${SITE.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div>
+</div></section>`;
+feed.innerHTML = html;
+
+const secs = [...feed.children];
+let soundOn = false, cur = 0;
+const likes = new Set(), fine = matchMedia("(hover:hover) and (pointer:fine)").matches;
+function showToast(m) { toast.textContent = m; toast.classList.add("show"); clearTimeout(showToast.t); showToast.t = setTimeout(() => toast.classList.remove("show"), 1600); }
+function syncSound() {
+  document.querySelectorAll("video").forEach(v => v.muted = !soundOn);
+  document.querySelectorAll(".snd").forEach(b => { b.innerHTML = soundOn ? ic.sound : ic.mute; });
+}
+
+document.querySelectorAll(".proj").forEach(sec => {
+  const stage = $(".stage", sec), v = $("video", sec), bar = $(".bar b", sec), id = sec.id;
+  v.addEventListener("error", () => { v.remove(); const f = document.createElement("div"); f.className = "fallback"; f.textContent = "Video goes here: " + $("h2", sec).textContent; stage.prepend(f); });
+  v.addEventListener("timeupdate", () => { if (v.duration) bar.style.width = (v.currentTime / v.duration * 100) + "%"; });
+  stage.addEventListener("click", e => {
+    if (e.target.closest(".rail") || !v.isConnected) return;
+    if (v.paused) { v.play().catch(() => {}); stage.classList.remove("paused"); } else { v.pause(); stage.classList.add("paused"); }
+  });
+  if (fine) {
+    stage.addEventListener("pointermove", e => { const b = stage.getBoundingClientRect(), x = (e.clientX - b.left) / b.width - .5, y = (e.clientY - b.top) / b.height - .5; stage.style.transform = `perspective(1300px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg)`; });
+    stage.addEventListener("pointerleave", () => stage.style.transform = "");
+  }
+  $(".like", sec).onclick = e => { likes.has(id) ? likes.delete(id) : likes.add(id); e.currentTarget.classList.toggle("on", likes.has(id)); };
+  $(".snd", sec).onclick = () => { soundOn = !soundOn; syncSound(); showToast(soundOn ? "Sound on" : "Sound off"); };
+  $(".shr", sec).onclick = async () => {
+    const url = location.href.split("#")[0] + "#" + id;
+    try { if (navigator.share) { await navigator.share({ title: SITE.fullName || SITE.name, url }); return; } await navigator.clipboard.writeText(url); showToast("Link copied"); } catch (_) { showToast(url); }
+  };
+});
+
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    const v = $("video", en.target);
+    if (en.isIntersecting) {
+      cur = +en.target.dataset.i;
+      const inProj = cur >= 1 && cur <= N;
+      $("#count").textContent = inProj ? `${cur} / ${N}` : "";
+      history.replaceState(null, "", cur === 0 ? location.pathname : "#" + en.target.id);
+      if (v) { v.muted = !soundOn; v.play().catch(() => {}); $(".stage", en.target).classList.remove("paused"); }
+    } else if (v) { v.pause(); v.currentTime = 0; }
+  });
+}, { root: feed, threshold: 0.6 });
+secs.forEach(s => io.observe(s));
+
+const go = k => secs[Math.max(0, Math.min(secs.length - 1, k))].scrollIntoView({ behavior: "smooth" });
+addEventListener("keydown", e => {
+  if (["ArrowDown", "PageDown", "j"].includes(e.key)) { e.preventDefault(); go(cur + 1); }
+  if (["ArrowUp", "PageUp", "k"].includes(e.key)) { e.preventDefault(); go(cur - 1); }
+  if (e.key === "m") { soundOn = !soundOn; syncSound(); }
+});
+$("#contactBtn").onclick = e => { e.preventDefault(); go(secs.length - 1); };
+$("#aboutBtn").onclick = e => { e.preventDefault(); go(N + 1); };
+$("#brand").onclick = e => { e.preventDefault(); go(0); };
+$("#viewWork").onclick = e => { e.preventDefault(); go(1); };
+if ($("#heroContact")) $("#heroContact").onclick = e => { e.preventDefault(); go(secs.length - 1); };
+const pt = $(".portrait");
+if (pt && fine && !matchMedia("(prefers-reduced-motion:reduce)").matches) addEventListener("pointermove", e => {
+  pt.style.setProperty("--ry", (-8 + (e.clientX / innerWidth - .5) * 16) + "deg");
+  pt.style.setProperty("--rx", (-(e.clientY / innerHeight - .5) * 10) + "deg");
+});
+if (location.hash && $(location.hash)) setTimeout(() => $(location.hash).scrollIntoView(), 50);
+
+/* ---------- 3D scene: one object that moves and fades as you scroll ---------- */
+(function () {
+  if (!window.THREE) return;
+  const cv = $("#gl"), RM = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  let r;
+  try { r = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch (_) { return; }
+  r.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(40, 1, .1, 100);
+  cam.position.z = 7;
+  const g = new THREE.Group(); sc.add(g);
+  const knot = new THREE.Mesh(new THREE.TorusKnotGeometry(1.25, .38, 260, 36, 2, 3),
+    new THREE.MeshStandardMaterial({ color: 0xe6e6e6, metalness: .8, roughness: .2 }));
+  const wire = new THREE.Mesh(new THREE.TorusKnotGeometry(1.25, .38, 120, 14, 2, 3),
+    new THREE.MeshBasicMaterial({ color: 0xffffff, wireframe: true, transparent: true, opacity: .13 }));
+  wire.scale.setScalar(1.4); g.add(knot, wire);
+  const n = 800, pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { const d = 4 + Math.random() * 6, a = Math.random() * 6.283, b = Math.acos(2 * Math.random() - 1); pos.set([d * Math.sin(b) * Math.cos(a), d * Math.sin(b) * Math.sin(a), d * Math.cos(b)], i * 3); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({ size: .022, color: 0xffffff, transparent: true, opacity: .55 })); sc.add(pts);
+  sc.add(new THREE.AmbientLight(0xffffff, .35));
+  [[0x8ab4ff, 3, 3, 4], [0xffb48a, -4, -2, 3], [0xffffff, 0, 4, 5]].forEach(l => { const p = new THREE.PointLight(l[0], 1.6, 30); p.position.set(l[1], l[2], l[3]); sc.add(p); });
+
+  const D = { hero: [2.5, 0, 1.25, 1], proj: [-3.4, 0, .55, .14], about: [0, 0, 1.7, .1], contact: [2.2, 0, 1, .9] };
+  const Mo = { hero: [.55, 1.2, .5, 1], proj: [0, 0, .5, .12], about: [0, 0, 1.5, .1], contact: [0, 1.7, .7, .9] };
+  const target = () => { const m = innerWidth < 800 ? Mo : D; return cur === 0 ? m.hero : cur <= N ? m.proj : cur === N + 1 ? m.about : m.contact; };
+  const S = [...target()], mouse = { x: 0, y: 0 };
+  addEventListener("pointermove", e => { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; });
+  function size() { r.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); }
+  addEventListener("resize", size); size();
+  (function tick(t) {
+    requestAnimationFrame(tick);
+    const a = target(); for (let i = 0; i < 4; i++) S[i] += (a[i] - S[i]) * .06;
+    cv.style.opacity = S[3];
+    if (S[3] < .03) return;
+    const tt = RM ? 0 : t, prog = feed.scrollTop / innerHeight;
+    g.position.set(S[0], S[1], 0); g.scale.setScalar(S[2]);
+    g.rotation.y = tt * .0002 + prog * .5 + mouse.x * .9;
+    g.rotation.x = mouse.y * .6 + prog * .2;
+    wire.rotation.y = -tt * .0001; pts.rotation.y = tt * .00003;
+    r.render(sc, cam);
+  })(0);
+})();
+</script>
+</body>
+</html>
