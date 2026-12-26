@@ -115,9 +115,9 @@ const SITE = {
   cv: "", // Optional: place resume.pdf in this folder and set cv: "resume.pdf"
   photo: "aliyu.jpg",
   aboutTitle: "Story first. Then motion, rhythm and polish.",
-  about: "I'm Aliyu Hassan Abdulkadir, a motion graphics designer and video editor with 1 year of experience crafting product promos, kinetic typography, and social-first edits. I focus on sharp pacing, clean design systems, and purposeful movement that holds attention from the first frame.",
+  about: "I'm Aliyu Hassan Abdulkadir, a motion graphics designer and video editor with 1+ year of experience crafting product promos, kinetic typography, and social-first edits. I focus on sharp pacing, clean design systems, and purposeful movement that holds attention from the first frame.",
   stats: [
-    { n: "1", l: "Year of experience" },
+    { n: "1+", l: "Year of experience" },
     { n: "20+", l: "Projects delivered" }
   ],
   skills: [
@@ -149,7 +149,7 @@ const PROJECTS = [
     client: "oraimo (Concept)",
     year: "2026",
     role: "Motion design, product showcase",
-    desc: "High-impact vertical hardware commercial featuring exploded acoustic callouts, kinetic typography and bold transitions.",
+    desc: "",
     tags: ["After Effects", "Illustrator"],
     video: "oraimo-spacebuds2.mp4",
     poster: "oraimo-spacebuds2.jpg",
@@ -160,7 +160,7 @@ const PROJECTS = [
     client: "Google Gemini (Concept)",
     year: "2026",
     role: "UI motion, product film",
-    desc: "Sleek AI product spot highlighting multi-file prompting and responsive interface motion in a tight 13-second cut.",
+    desc: "",
     tags: ["After Effects", "Illustrator"],
     video: "gemini-neon.mp4",
     poster: "gemini-neon.jpg",
@@ -171,7 +171,7 @@ const PROJECTS = [
     client: "Bybit (Concept)",
     year: "2026",
     role: "Motion design, UI animation",
-    desc: "Fast-paced vertical promo showcasing crypto, stocks, gold and AI trading through clean kinetic UI.",
+    desc: "",
     tags: ["After Effects", "Illustrator"],
     video: "bybit-showreel.mp4",
     poster: "bybit-showreel.jpg",
@@ -182,7 +182,7 @@ const PROJECTS = [
     client: "Giserve",
     year: "2026",
     role: "Motion design, product storytelling",
-    desc: "Clean fintech motion ad highlighting instant wallet funding, live balances and seamless app flows.",
+    desc: "",
     tags: ["After Effects", "Illustrator"],
     video: "giserve.mp4",
     poster: "giserve.jpg",
@@ -193,7 +193,7 @@ const PROJECTS = [
     client: "Personal Showcase",
     year: "2026",
     role: "Direction, editorial motion",
-    desc: "Widescreen Swiss editorial title sequence and After Effects process showcase built with bold grid typography.",
+    desc: "",
     tags: ["After Effects", "Illustrator"],
     video: "storyboard-showcase.mp4",
     poster: "storyboard-showcase.jpg",
@@ -204,7 +204,7 @@ const PROJECTS = [
     client: "Personal Project",
     year: "2026",
     role: "Direction, editing, motion design",
-    desc: "Cinematic vertical visual essay blending archival montage, kinetic headlines and rhythmic sound design.",
+    desc: "",
     tags: ["After Effects", "Premiere Pro"],
     video: "hope.mp4",
     poster: "hope.jpg",
@@ -215,7 +215,7 @@ const PROJECTS = [
     client: "Personal Study",
     year: "2026",
     role: "Kinetic type, visual design",
-    desc: "Minimal editorial lyric animation pairing serif typography with particle motifs and crisp beat-synced pacing.",
+    desc: "",
     tags: ["After Effects"],
     video: "kendrick.mp4",
     poster: "kendrick.jpg",
@@ -226,7 +226,7 @@ const PROJECTS = [
     client: "Social Concept",
     year: "2026",
     role: "Motion graphics, pacing",
-    desc: "Punchy vertical Instagram motion reel driven by bold display typography, color contrast and snappy cuts.",
+    desc: "",
     tags: ["After Effects", "Premiere Pro"],
     video: "ig-animation.mp4",
     poster: "ig-animation.jpg",
@@ -263,8 +263,7 @@ PROJECTS.forEach((p, i) => {
       <video playsinline muted loop preload="${i < 2 ? "auto" : "metadata"}" ${p.poster ? `poster="${esc(p.poster)}"` : ""} src="${esc(p.video)}"></video>
       <div class="shade"></div>
       <div class="info"><h2>${esc(p.title)}</h2>
-        <div class="meta">${esc(p.client)}, ${esc(p.year)}. ${esc(p.role)}${p.tags && p.tags.length ? ". " + esc(p.tags.join(", ")) : ""}</div>
-        <p class="desc">${esc(p.desc)}</p></div>
+        <div class="meta">${esc(p.client)}, ${esc(p.year)}. ${esc(p.role)}${p.tags && p.tags.length ? ". " + esc(p.tags.join(", ")) : ""}</div>${p.desc ? `\n        <p class="desc">${esc(p.desc)}</p>` : ""}</div>
       <div class="rail">
         <button class="like" aria-label="Like">${ic.heart}</button>
         <button class="snd" aria-label="Toggle sound">${ic.mute}</button>
